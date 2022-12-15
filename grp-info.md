@@ -1,8 +1,8 @@
 # Team 6 # 
 |sr no.|name|adresss|hobbies|photo|
 |------|----|-------|--------|-----------|
-1|vijay ryar|belgaum|teaching|
-2|praveen|belgaum|cricket|
-3|ramchandra|belgaum|video games|
-4|raj pawar|belgaum|swimming| 
+1|Vijay Rayar|KLE Technological Universitys, Dr. MSSCET Belgaum |teaching|
+2|Praveen|Belgaum|cricket|
+3|Ramchandra|Belgaum|video games|
+4|Raj pawar|Belgaum|swimming| 
 5|
